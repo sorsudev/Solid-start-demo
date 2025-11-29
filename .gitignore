@@ -1,0 +1,7 @@
+.env
+comando.sh
+*/node_modules
+frontend/playwright-report/
+frontend/test-results/
+
+backend/coverage/

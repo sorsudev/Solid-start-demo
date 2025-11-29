@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background-rgb: 214, 219, 220;
+  --foreground-rgb: 0, 0, 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-rgb: 0, 0, 0;
+    --foreground-rgb: 255, 255, 255;
+  }
+}
+
+body {
+  background: rgb(var(--background-rgb));
+  color: rgb(var(--foreground-rgb));
+}
+
+.gridjs-table {
+  background: #ffffff !important;
+  color: #111827 !important;
+}
+
+.gridjs-th,
+.gridjs-td {
+  border-color: #e5e7eb !important; /* gray-200 */
+}
+
+.gridjs-footer {
+  background: #f9fafb !important; /* gray-50 */
+}
